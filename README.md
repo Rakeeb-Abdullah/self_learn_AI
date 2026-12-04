@@ -1,8 +1,8 @@
 # Self-Learning AI
 
-A personal, hands-on journey through machine learning, deep learning, computer vision, sequence modeling, and transformers—from scratch with NumPy, scikit-learn, and PyTorch.
+A personal, hands-on journey through the basics of machine learning, deep learning, computer vision, sequence modeling, and transformers—from scratch with NumPy, scikit-learn, and PyTorch.
 
-> **Status:** 🚧 In progress — more weeks and projects will be added as I continue learning.
+> **Status:** This covers the basics I've learned so far. Going forward, I'm hoping to learn more by building projects—and I may come back to this repo later to explore Vision-Language Models (VLMs).
 
 ---
 
