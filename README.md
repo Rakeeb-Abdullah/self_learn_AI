@@ -30,6 +30,9 @@ A personal, hands-on journey through the basics of machine learning, deep learni
 - **Data Pipeline for TinyStories:** Wrote a tokenization and memory-mapped binary dataset pipeline (`MemmapDataset`) using the GPT-2 tokenizer (`openai-community/gpt2`) and `roneneldan/TinyStories` ([`prepare_data.py`](week_5/prepare_data.py)).
 - **MiniGPT Training:** Assembled a ~30M-parameter decoder-only transformer (`MiniGPT`) with weight tying, `bfloat16` mixed precision, cosine LR warmup/decay, and gradient accumulation to train and generate stories on TinyStories ([`mini_gpt.ipynb`](week_5/mini_gpt.ipynb)).
 
+### Week 6 — Parameter-Efficient Fine-Tuning (LoRA & QLoRA)
+- **LoRA from Scratch & QLoRA:** Studied LoRA and QLoRA for memory-efficient fine-tuning, and implemented `LoRALinear` (including `merge`/`unmerge` weight folding), `inject_lora`, and `print_trainable_parameters` in PyTorch ([`lora.ipynb`](week_6/lora.ipynb)).
+
 ---
 
 ## Setup
