@@ -33,6 +33,11 @@ A personal, hands-on journey through the basics of machine learning, deep learni
 ### Week 6 — Parameter-Efficient Fine-Tuning (LoRA & QLoRA)
 - **LoRA from Scratch & QLoRA:** Studied LoRA and QLoRA for memory-efficient fine-tuning, and implemented `LoRALinear` (including `merge`/`unmerge` weight folding), `inject_lora`, and `print_trainable_parameters` in PyTorch ([`lora.ipynb`](week_6/lora.ipynb)).
 
+### Week 7 — QLoRA Fine-Tuning on Custom Domain Data
+- **Custom Robotics Debugging Dataset:** Built an instruction/output dataset of embedded robotics and firmware debugging cases ([`build_dataset.py`](week_7/build_dataset.py), [`robotics_debug.jsonl`](week_7/robotics_debug.jsonl)).
+- **QLoRA Fine-Tuning (`Qwen2.5-Coder-3B-Instruct`):** Loaded `Qwen/Qwen2.5-Coder-3B-Instruct` in 4-bit NF4 quantization with `bitsandbytes`, attached `peft` LoRA adapters across attention and MLP projections, and trained with chat-template tokenization and prompt-token loss masking ([`model.py`](week_7/model.py)).
+- **Adapter Evaluation:** Compared base model vs. fine-tuned `robotics-lora` adapter responses on an unseen STM32 quadrature encoder bug report ([`test.py`](week_7/test.py)).
+
 ---
 
 ## Setup
